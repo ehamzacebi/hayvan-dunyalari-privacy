@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,11 +17,11 @@
 </head>
 <body>
     <div class="lang-toggle">
-        <button class="lang-btn active" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
-        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" id="btn-tr" onclick="setLang('tr')">Türkçe</button>
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
     </div>
 
-    <div id="tr" class="section active">
+    <div id="tr" class="section">
         <h1>Hizmet Şartları — Hayvan Dünyaları</h1>
         <p>Son güncelleme: 8 Aralık 2026</p>
 
@@ -59,7 +59,7 @@
         <p><a href="mailto:ens.hamzacebi@gmail.com">ens.hamzacebi@gmail.com</a></p>
     </div>
 
-    <div id="en" class="section">
+    <div id="en" class="section active">
         <h1>Terms of Service — Animal Worlds</h1>
         <p>Last updated: December 8, 2026</p>
 
@@ -104,7 +104,6 @@
             document.getElementById(lang).classList.add('active');
             document.getElementById('btn-' + lang).classList.add('active');
         }
-        if (!(navigator.language || 'tr').toLowerCase().startsWith('tr')) setLang('en');
     </script>
 </body>
 </html>
